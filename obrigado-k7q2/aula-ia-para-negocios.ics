@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Growmate//Aula ao vivo//PT
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aula-ia-negocios-20261207@growmate.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261207T220000Z
+DTEND:20261208T000000Z
+SUMMARY:Aula ao vivo: IA para negócios (Cleiton Campano)
+LOCATION:https://meet.google.com/dah-jdvn-gyq
+URL:https://meet.google.com/dah-jdvn-gyq
+DESCRIPTION:Entre pelo Google Meet: https://meet.google.com/dah-jdvn-gyq
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:A aula começa em 30 minutos
+END:VALARM
+END:VEVENT
+END:VCALENDAR
