@@ -3,9 +3,261 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Aula ao vivo: IA para negócios</title>
-<meta http-equiv="refresh" content="0; url=https://lastlink.com/p/CFD1FDB10">
+<title>Aula ao vivo: IA para negócios, como automatizar os seus processos · 07/12</title>
+<meta name="description" content="Aula ao vivo com Cleiton Campano. Segunda, 07/12, às 19h, pelo Google Meet. Aprenda a usar a IA de maneira estratégica na sua rotina, desde a parte administrativa até a execução. R$ 29,90.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cleitoncampano.github.io/aula-ia-para-negocios/">
+<meta property="og:title" content="IA para negócios: como automatizar os seus processos">
+<meta property="og:description" content="Aula ao vivo com Cleiton Campano. Segunda, 07/12, às 19h. R$ 29,90.">
+<meta property="og:image" content="https://cleitoncampano.github.io/aula-ia-para-negocios/capa.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Poppins:wght@400;500;600&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#F5F2EB; --paper:#FBFAF6; --ink:#121212; --muted:#5B574F; --line:#E2DDD2;
+    --accent:#FF4D2E; --accent-ink:#E63E20;
+    --sans:"Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --display:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --serif:"Instrument Serif", Georgia, serif;
+    --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+    --wrap:1120px;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--ink); font:400 17px/1.6 var(--sans); -webkit-font-smoothing:antialiased; }
+  img { display:block; max-width:100%; }
+  a { color:inherit; }
+  .wrap { max-width:var(--wrap); margin:0 auto; padding:0 24px; }
+  .label { font:500 13px/1.3 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+
+  /* topo */
+  header { padding:28px 0; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+  header img { height:24px; width:auto; }
+
+  /* hero */
+  .hero { padding:24px 0 72px; }
+  .hero .wrap { display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center; }
+  h1 { margin-top:18px; font:700 clamp(40px,5.6vw,68px)/1.02 var(--display); letter-spacing:-.035em; }
+  h1 em { display:block; font:italic 400 1.08em/1 var(--serif); letter-spacing:-.01em; color:var(--accent); margin-bottom:.08em; }
+  .lead { margin-top:24px; font-size:19px; max-width:34ch; color:#2a2825; }
+  .lead strong { font-weight:600; color:var(--ink); }
+  .buy { margin-top:36px; display:flex; flex-wrap:wrap; align-items:center; gap:20px 28px; }
+  .price small { display:block; font:500 13px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:6px; }
+  .price strong { font:800 48px/1 var(--display); letter-spacing:-.04em; color:var(--accent); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:20px 32px; border-radius:999px; background:var(--ink); color:#fff; font:600 17px/1 var(--sans); text-decoration:none; transition:transform .15s ease, background .15s ease; }
+  .btn:hover { background:#000; transform:translateY(-1px); }
+  .btn:active { transform:translateY(0); }
+  .btn svg { width:18px; height:18px; }
+  .fine { margin-top:14px; font-size:14px; color:var(--muted); }
+
+  .photo { position:relative; }
+  .photo img { width:100%; height:auto; aspect-ratio:4/5; max-height:calc(100vh - 120px); min-height:480px; object-fit:cover; object-position:50% 25%; border-radius:4px; }
+  .tag { position:absolute; left:-28px; bottom:40px; background:var(--paper); border:1px solid var(--ink); padding:14px 20px 12px; }
+  .tag b { display:block; font:700 28px/1 var(--display); letter-spacing:-.045em; }
+  .tag span { display:block; margin-top:8px; font:500 11px/1.2 var(--mono); letter-spacing:.1em; text-transform:uppercase; }
+
+  /* frase */
+  .quote { background:var(--ink); color:var(--bg); padding:88px 0; }
+  .quote p { font:italic 400 clamp(36px,5vw,64px)/1.1 var(--serif); max-width:26ch; }
+  .quote p span { color:var(--accent); }
+
+  /* blocos */
+  section.block { padding:96px 0; border-bottom:1px solid var(--line); }
+  h2 { font:700 clamp(30px,3.6vw,44px)/1.08 var(--display); letter-spacing:-.03em; max-width:22ch; }
+  h2 em { font:italic 400 1.1em/1 var(--serif); color:var(--accent); }
+  .grid { margin-top:48px; display:grid; grid-template-columns:repeat(2,1fr); gap:0; border-top:1px solid var(--ink); }
+  .item { padding:32px 32px 36px 0; border-bottom:1px solid var(--line); }
+  .item:nth-child(odd) { border-right:1px solid var(--line); }
+  .item:nth-child(even) { padding-left:32px; }
+  .item .n { font:500 13px/1 var(--mono); color:var(--accent); letter-spacing:.1em; }
+  .item h3 { margin-top:16px; font:600 22px/1.25 var(--display); letter-spacing:-.02em; }
+  .item p { margin-top:10px; color:var(--muted); font-size:16px; }
+
+  .about { display:grid; grid-template-columns:.8fr 1.2fr; gap:56px; align-items:start; }
+  .about p { font-size:19px; color:#2a2825; }
+  .about p + p { margin-top:18px; }
+  .about p.label { font-size:13px; color:var(--muted); }
+
+  .facts { margin-top:48px; display:grid; grid-template-columns:repeat(4,1fr); border:1px solid var(--ink); background:var(--paper); }
+  .fact { padding:24px; }
+  .fact + .fact { border-left:1px solid var(--line); }
+  .fact b { display:block; margin-top:10px; font:600 20px/1.25 var(--display); letter-spacing:-.02em; }
+
+  /* chamada final */
+  .final { padding:104px 0 120px; text-align:center; }
+  .final h2 { margin:0 auto; }
+  .final .price { margin-top:32px; }
+  .final .price strong { font-size:64px; }
+  .final .btn { margin-top:28px; padding:22px 40px; font-size:18px; background:var(--accent); }
+  .final .btn:hover { background:var(--accent-ink); }
+
+  footer { padding:32px 0 48px; border-top:1px solid var(--line); }
+  footer .wrap { display:flex; justify-content:space-between; gap:16px; font:500 13px/1.4 var(--mono); letter-spacing:.06em; color:var(--muted); }
+  footer a { text-decoration:none; }
+
+  /* barra fixa no celular */
+  .sticky { position:fixed; left:0; right:0; bottom:0; z-index:10; display:none; align-items:center; justify-content:space-between; gap:12px; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); background:var(--paper); border-top:1px solid var(--line); transform:translateY(110%); transition:transform .25s ease; }
+  .sticky.on { transform:none; }
+  .sticky .p { font:800 24px/1 var(--display); letter-spacing:-.03em; color:var(--accent); }
+  .sticky .p small { display:block; font:500 11px/1.2 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+  .sticky .btn { padding:16px 22px; font-size:16px; }
+
+  @media (max-width:860px) {
+    .hero { padding:8px 0 56px; }
+    .hero .wrap { grid-template-columns:1fr; gap:40px; }
+    .photo { order:-1; margin:0 -24px; }
+    .photo img { border-radius:0; aspect-ratio:4/3; max-height:none; min-height:0; object-position:50% 18%; }
+    .tag { left:24px; bottom:16px; max-width:calc(100% - 48px); padding:10px 14px 9px; }
+    .tag b { font-size:20px; }
+    .tag span { font-size:10px; margin-top:6px; }
+    .lead { font-size:18px; }
+    .buy { gap:16px; }
+    .buy .btn { width:100%; }
+    .quote { padding:64px 0; }
+    section.block { padding:72px 0; }
+    .grid { grid-template-columns:1fr; }
+    .item, .item:nth-child(even) { padding:28px 0 30px; border-right:0; }
+    .item:nth-child(odd) { border-right:0; }
+    .about { grid-template-columns:1fr; gap:24px; }
+    .about p { font-size:18px; }
+    .facts { grid-template-columns:1fr 1fr; }
+    .fact:nth-child(3) { border-left:0; }
+    .fact:nth-child(n+3) { border-top:1px solid var(--line); }
+    .final { padding:80px 0 120px; }
+    .final .btn { width:100%; }
+    footer .wrap { flex-direction:column; }
+    header .label { display:none; }
+    .sticky { display:flex; }
+  }
+  @media (prefers-reduced-motion:reduce) { * { transition:none !important; scroll-behavior:auto !important; } }
+</style>
 </head>
-<body><p><a href="https://lastlink.com/p/CFD1FDB10">Ir para a inscrição</a></p></body>
+<body>
+
+<header>
+  <div class="wrap">
+    <img src="logo-growmate.png" alt="Growmate" width="1182" height="171">
+    <span class="label">Aula ao vivo · 07/12</span>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">Segunda, 07/12 · 19h · Ao vivo</p>
+        <h1><em>IA para negócios:</em> como automatizar os seus processos.</h1>
+        <p class="lead"><strong>Aprenda a usar a IA de maneira estratégica</strong> na sua rotina, desde a parte administrativa até a execução.</p>
+        <div class="buy" id="comprar">
+          <div class="price"><small>Por apenas</small><strong>R$ 29,90</strong></div>
+          <a class="btn" href="https://lastlink.com/p/CFD1FDB10">Quero minha vaga
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <p class="fine">Pix ou cartão. O link da aula aparece assim que o pagamento é confirmado.</p>
+      </div>
+      <figure class="photo">
+        <img src="foto-cleiton.jpg" alt="Cleiton Campano trabalhando no notebook" width="1080" height="1350">
+        <figcaption class="tag"><b>Cleiton Campano</b><span>Especialista em IA e experiência do cliente</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap">
+      <p>“Eu vou te apresentar o seu <span>novo funcionário do mês</span>.”</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <p class="label">O que você leva da aula</p>
+      <h2 style="margin-top:16px">Menos tarefa repetida, <em>mais tempo</em> para o que importa.</h2>
+      <div class="grid">
+        <div class="item">
+          <span class="n">01</span>
+          <h3>Onde a IA já cabe na sua rotina</h3>
+          <p>As tarefas do dia a dia que você pode passar para a IA a partir de amanhã.</p>
+        </div>
+        <div class="item">
+          <span class="n">02</span>
+          <h3>Do administrativo à execução</h3>
+          <p>Como transformar um processo da empresa em passos que a IA executa por você.</p>
+        </div>
+        <div class="item">
+          <span class="n">03</span>
+          <h3>Como usar do jeito certo</h3>
+          <p>Os fundamentos para a IA entregar resultado bom e você confiar no que ela faz.</p>
+        </div>
+        <div class="item">
+          <span class="n">04</span>
+          <h3>Perguntas ao vivo</h3>
+          <p>Traga um processo do seu negócio e tire as suas dúvidas na hora.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap about">
+      <div>
+        <p class="label">Quem vai te ensinar</p>
+        <h2 style="margin-top:16px">Cleiton <em>Campano</em></h2>
+      </div>
+      <div>
+        <p>Fundador da Growmate, empresa que coloca a IA para trabalhar no atendimento e nas vendas de outras empresas.</p>
+        <p>Especialista em IA e experiência do cliente, com passagem por Algar Tech, ESAMC, Zup e Dock. Nesta aula, mostra na prática como ele usa a IA no próprio dia a dia.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="facts">
+        <div class="fact"><span class="label">Quando</span><b>Segunda, 07/12</b></div>
+        <div class="fact"><span class="label">Horário</span><b>19h, de Brasília</b></div>
+        <div class="fact"><span class="label">Onde</span><b>Ao vivo, no Google Meet</b></div>
+        <div class="fact"><span class="label">Acesso</span><b>Link na hora da compra</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <p class="label">Vagas para a aula de 07/12</p>
+      <h2 style="margin-top:16px">Garanta o seu lugar na <em>aula ao vivo</em>.</h2>
+      <div class="price"><strong>R$ 29,90</strong></div>
+      <a class="btn" href="https://lastlink.com/p/CFD1FDB10">Quero minha vaga
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <p class="fine">Pagamento seguro pela Lastlink, com Pix ou cartão.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Growmate · Aula ao vivo IA para negócios</span>
+    <span><a href="https://www.instagram.com/growmate.io/">@growmate.io</a> · <a href="https://www.instagram.com/cleitoncampano/">@cleitoncampano</a></span>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <div class="p"><small>07/12 · 19h</small>R$ 29,90</div>
+  <a class="btn" href="https://lastlink.com/p/CFD1FDB10" tabindex="-1">Quero minha vaga</a>
+</div>
+
+<script>
+  // barra fixa aparece depois que o botão do topo sai da tela
+  var alvo = document.getElementById('comprar'), barra = document.getElementById('sticky');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) {
+      var passou = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
+      barra.classList.toggle('on', passou);
+    }).observe(alvo);
+  }
+</script>
+</body>
 </html>
